@@ -1,9 +1,11 @@
 # kermanich registry
 
-The add-on for container images, so that programs start without an outside registry. Part of [kermanich](https://github.com/kermanich/design/blob/main/IDEA.md), a planned replacement for Kubernetes and Terraform Enterprise.
+The planned add-on for container images, so that programs start without an outside registry.
 
-**Nothing is built yet.** The specs say what each 8-hour build will produce. Numbers count builds of the whole system, so some are missing here.
+**Nothing is built yet.** This repository holds only the plan, [`spec5.md`](spec5.md).
 
-- [`spec5.md`](spec5.md): build 5
+Part of [kermanich](https://github.com/kermanich), one control plane for a cluster and the cloud around it. **Early work: not ready for production.**
 
-Licence: Apache-2.0.
+## Licence
+
+Apache-2.0, see [`LICENSE`](LICENSE).
